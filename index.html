@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manga Tag</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>ทายดิ๊มังงะเรื่องนี้แท็กอาไร?</h1>
+
+    <div class="cover-box">
+      <img id="manga-cover" src="" alt="ปกมังงะ" />
+    </div>
+
+    <p class="instruction">เลือกแท็กที่ตรงกับเรื่องนี้ <strong>2 ข้อ</strong></p>
+
+    <div id="tags-container" class="tags-grid"></div>
+
+    <button id="submit-btn" class="action-btn" disabled>ยืนยันคำตอบ (0/2)</button>
+
+    <div id="result-box" class="result-box hidden"></div>
+
+    <button id="dev-next-day" class="dev-btn">เปลี่ยนเรื่อง</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
